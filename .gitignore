@@ -1,0 +1,5 @@
+data/*.csv
+*.csv
+submissions/*.csv
+
+!data/README.md
